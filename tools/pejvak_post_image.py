@@ -100,7 +100,7 @@ def main():
     logo = Image.open(a.logo).convert("RGBA")
     logo.thumbnail((96, 96))
     plate = Image.new("RGBA", (120, 120), (0, 0, 0, 0))
-    ImageDraw.Draw(plate).ellipse([0, 0, 119, 119], fill=(255, 255, 255, 235))
+    ImageDraw.Draw(plate).ellipse([0, 0, 119, 119], fill=(255, 255, 255, 255))
     plate.alpha_composite(logo, ((120 - logo.width) // 2, (120 - logo.height) // 2))
     mask = Image.new("L", (120, 120), 0)
     ImageDraw.Draw(mask).ellipse([0, 0, 119, 119], fill=255)
